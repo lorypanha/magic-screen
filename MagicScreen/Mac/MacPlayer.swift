@@ -10,6 +10,7 @@ final class MacPlayer: NSView {
     private var format: CMVideoFormatDescription?
     private var pending: DispatchWorkItem?, told: ScreenSize?
     var onSize: ((ScreenSize) -> Void)?
+    var onTouch: ((Touch) -> Void)?
 
     override init(frame: NSRect) {
         super.init(frame: frame)
@@ -68,6 +69,49 @@ final class MacPlayer: NSView {
         }
         screen.enqueue(sample)
         return screen.status != .failed
+    }
+
+    // MARK: Local input forwarding
+
+    override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
+
+    private func normalized(_ e: NSEvent) -> (Float, Float)? {
+        let vr = videoRect
+        guard vr.width > 0, vr.height > 0 else { return nil }
+        let p = convert(e.locationInWindow, from: nil)
+        let x = min(max((p.x - vr.minX) / vr.width, 0), 1)
+        let y = min(max(1.0 - (p.y - vr.minY) / vr.height, 0), 1)
+        return (Float(x), Float(y))
+    }
+
+    override func mouseDown(with e: NSEvent) {
+        guard let (x, y) = normalized(e) else { return }
+        onTouch?(Touch(.down, x, y))
+    }
+
+    override func mouseDragged(with e: NSEvent) {
+        guard let (x, y) = normalized(e) else { return }
+        onTouch?(Touch(.drag, x, y))
+    }
+
+    override func mouseUp(with e: NSEvent) {
+        guard let (x, y) = normalized(e) else { return }
+        onTouch?(Touch(.up, x, y))
+    }
+
+    override func rightMouseDown(with e: NSEvent) {
+        guard let (x, y) = normalized(e) else { return }
+        onTouch?(Touch(.right, x, y))
+    }
+
+    override func scrollWheel(with e: NSEvent) {
+        guard let (x, y) = normalized(e) else { return }
+        if e.scrollingDeltaX != 0 || e.scrollingDeltaY != 0 {
+            onTouch?(Touch(.scroll, x, y, dx: Float(e.scrollingDeltaX), dy: Float(e.scrollingDeltaY)))
+        }
+        if e.phase == .ended || e.phase == .cancelled {
+            onTouch?(Touch(.lift, x, y))
+        }
     }
 
     // MARK: The sender's pointer

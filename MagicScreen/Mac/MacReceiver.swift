@@ -20,6 +20,11 @@ import IOKit.pwr_mgt
             guard let l = self?.link, let d = try? JSONEncoder().encode(s) else { return }
             l.queue.async { l.send(.size, d) }
         }
+        player.onTouch = { [weak self] t in
+            guard let l = self?.link else { return }
+            let d = t.packed()
+            l.queue.async { l.send(.touch, d) }
+        }
     }
 
     func start() {
