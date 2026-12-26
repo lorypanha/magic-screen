@@ -1,0 +1,31 @@
+# Makes "Magic Screen for iPad and iPhone.xcodeproj": run `xcodegen` here after adding files.
+name: Magic Screen for iPad and iPhone
+options: { bundleIdPrefix: local.magicscreen, deploymentTarget: { iOS: "16.0" } }
+targets:
+  Magic Screen:
+    type: application
+    platform: iOS
+    sources: [iPad, Shared]
+    info:
+      path: iPad/Info.plist
+      properties:
+        CFBundleDisplayName: Magic Screen
+        CFBundleShortVersionString: "0.6"
+        UILaunchScreen: {}
+        UIStatusBarHidden: false
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UIApplicationSceneManifest: { UIApplicationSupportsMultipleScenes: false }
+        NSLocalNetworkUsageDescription: So your Mac can find this device on the same Wi-Fi and send its extra screen.
+        NSBonjourServices: [_magicscreen._tcp]
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nhajuly.magicscreen
+      TARGETED_DEVICE_FAMILY: "1,2"
+      SUPPORTS_MACCATALYST: YES
+      SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+      SWIFT_VERSION: "5.0"
+      CODE_SIGN_STYLE: Automatic
+      DEVELOPMENT_TEAM: C43MNV7389
+      SWIFT_OPTIMIZATION_LEVEL: "-O"
+      SWIFT_COMPILATION_MODE: wholemodule

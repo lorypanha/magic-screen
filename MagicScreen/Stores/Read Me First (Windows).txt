@@ -1,0 +1,53 @@
+Magic Screen for Windows - test version, free to try
+
+Turns an Android tablet or phone, an iPad or an iPhone into an extra screen for your PC.
+No account and no sign-in. Everything goes straight between your two devices.
+
+PLEASE KNOW: I don't have a Windows PC, so this has never run on a real one.
+You are the first. It may not work, and your report is what will fix it.
+Please don't try it on a PC you need for something important today.
+
+You need: Windows 10 or 11, 64-bit, and a graphics chip that can make HEVC video
+(most from the last 8 years or so can). The Android app needs Android 8 or later.
+
+
+1. OPEN IT ON THE PC
+- Right-click the .zip, choose Extract All, and open Magic Screen.exe from the new folder.
+- If Windows shows "Windows protected your PC", click More info, then Run anyway.
+  It says this because the app isn't registered with Microsoft yet.
+- Click "Check this PC" at the bottom. It says whether your PC can do it.
+
+2. ADD THE DISPLAY DRIVER (for a real extra screen)
+- Windows can't add an extra screen by itself. A free, open-source driver does that:
+  Virtual Display Driver, at github.com/VirtualDrivers/Virtual-Display-Driver
+  It is made by other people, not by me. Magic Screen has a button that opens its page.
+- Download its Control app, open it, and choose Download & install. Windows asks for permission.
+- Come back to Magic Screen and click "I've installed it". Restart the PC if Windows asks.
+- Don't want it? Choose "Try without it, and copy this screen". That shows a copy of your main screen.
+
+3. ON THE TABLET OR PHONE
+- Android: copy "Magic Screen for Android.apk" to it, open it, and allow the install.
+- iPad and iPhone: Apple only lets me install it in person for now.
+- Open Magic Screen.
+
+4. CONNECT
+- Put both on the same Wi-Fi. On the PC, click the device.
+- Both show the same code. Confirm on both. You only do this once.
+- Drag any window onto the new screen.
+- USB cable: iPad and iPhone only, and the PC needs Apple's "Apple Devices" app. Android uses Wi-Fi on Windows.
+
+TOUCH
+Tap to click. Swipe to scroll. Hold for a right-click, or hold and move to drag.
+
+
+SEND ME THIS, EVEN IF NOTHING WORKED
+Leave a review on the page you got it from, or send me a message. Good or bad, I'm happy to hear it,
+and it helps me make the app better.
+1. What "Check this PC" said.
+2. Click "Copy report" and paste it in your message. It lists your Windows version, graphics chip,
+   screens and any errors. It has no passwords, codes or pictures of your screen.
+3. Which tablet or phone, and where it stopped or felt wrong.
+
+TO REMOVE IT
+Right-click its icon near the clock, choose Quit, then delete the folder and
+%LOCALAPPDATA%\Magic Screen. Remove the display driver in its own Control app.

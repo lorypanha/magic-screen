@@ -1,0 +1,46 @@
+Magic Screen - test version, free to try
+
+This is a test version, and I'm still working on it. Please leave a review on the page you got it
+from and tell me what could be better. I'm happy to hear it.
+
+Turns an Android tablet or phone into an extra screen for your Mac.
+On Windows? Open the Windows .zip instead. It has its own guide.
+No account and no sign-in. Everything goes straight between your two devices.
+
+You need: a Mac with an Apple chip (M1 or later) and macOS 14 or later,
+and an Android tablet or phone with Android 8 or later.
+
+
+1. ON THE MAC
+- Open "Magic Screen for Mac.dmg" and drag Magic Screen to Applications. Open it from there.
+- macOS will say it can't check the app, because it isn't registered with Apple yet. Click Done.
+- Open System Settings > Privacy & Security, scroll down, and click Open Anyway next to Magic Screen. You only do this once.
+- Allow Screen Recording when asked, then quit Magic Screen and open it again.
+- For touch, also allow Accessibility.
+
+2. ON THE TABLET OR PHONE
+- Copy "Magic Screen for Android.apk" to it, for example with Google Drive or Telegram, and open the file.
+- Android asks whether that app may install other apps. Allow it, then tap Install. You can turn this off again afterwards.
+- Open Magic Screen.
+- In some countries Android may refuse apps from outside its store. If it does, please tell me.
+
+3. CONNECT
+- Put both on the same Wi-Fi, or plug in a USB cable for the least delay. The first time with a cable, tap OK on the device.
+- On the Mac, click the device. Both show the same code. Confirm on both. You only do this once.
+- Drag any window onto the new screen.
+
+TOUCH
+Tap to click. Swipe to scroll. Hold for a right-click, or hold and move to drag.
+The round hand button turns touch on or off. Tap with three fingers to disconnect.
+
+
+WHAT I'D LOVE TO KNOW
+You may be the first to try it on your device, so please tell me what happens, good or bad.
+1. Which tablet or phone do you have, and which Android version?
+2. Did installing go well? Where did you get stuck?
+3. Did it connect by Wi-Fi? By cable?
+4. Was the picture smooth? Did touch feel right?
+5. Would you keep using it? What would you pay for it?
+
+TO REMOVE IT
+Mac: quit it, then move it to the Trash. Android: uninstall it like any other app.
