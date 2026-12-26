@@ -177,7 +177,16 @@ Contributions, bug reports, and real-device test reports are warmly welcome! Rea
   <img src="docs/goal.png" alt="$250 release goal breakdown" width="760" />
 </div>
 
-Hi — I'm **NhaJuly**, a full-time video editor and colorist in Phnom Penh, Cambodia, building Magic Screen after work. **Magic Screen will always be free** whether or not you donate. Contributions go directly toward the **$250 goal** for Apple Developer ($99/yr), Google Play ($25 once), a domain ($15/yr), year-two renewal, and payment fees:
+### About Me
+
+Hi — I'm **Panha Lory (NhaJuly)**, a video editor, colorist, and motion graphics specialist based in Phnom Penh, Cambodia (7+ years, 100+ projects, Blackmagic Design certified in DaVinci Resolve 20).
+
+Magic Screen is **not** an "AI-powered" app — it is a fast, lightweight, private native tool. As a working editor rather than a software company, **AI coding tools gave me the ability to build this myself** to solve a real problem I faced on my own desk, and I want to share it freely so freelancers, editors, digital marketers, and creators have a simpler, better way to work.
+
+- **Portfolio:** [nhajuly.pages.dev](https://nhajuly.pages.dev)
+- **Social:** [YouTube](https://www.youtube.com/@NhaJuly) · [Instagram](https://www.instagram.com/nha7uly/) · [TikTok](https://www.tiktok.com/@nha7uly) · [Facebook](https://www.facebook.com/Nha7uly/) · [LinkedIn](https://www.linkedin.com/in/panhalory/) · [Telegram](https://t.me/nhajuly)
+
+**Magic Screen will always be free** whether or not you donate. Contributions go directly toward the **$250 goal** for Apple Developer ($99/yr), Google Play ($25 once), a domain ($15/yr), year-two renewal, and payment fees:
 
 - **Gumroad ($0+):** [nhajuly.gumroad.com/l/magic-screen](https://nhajuly.gumroad.com/l/magic-screen)
 - **Payhip ($0+):** [payhip.com/b/PHIGB](https://payhip.com/b/PHIGB)
