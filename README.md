@@ -145,6 +145,15 @@ For supporters in Cambodia and across ASEAN using **ABA**, **Bakong**, or any **
 
 ---
 
+## Contributors
+
+Built with ❤️ by:
+- **NhaJuly** ([@lorypanha](https://github.com/lorypanha)) — Creator, design & direction
+- **Claude Code** — Engineering & architecture
+- **Antigravity** — Cross-platform engineering, QA & release automation
+
+---
+
 ## Contributing & License
 
 Pull requests, bug reports, and real-device test reports are warmly welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
