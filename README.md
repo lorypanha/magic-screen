@@ -1,19 +1,34 @@
+<div align="center">
+
+<img src="docs/icon.png" alt="Magic Screen" width="96" />
+
 # Magic Screen
 
 **Turn any phone, tablet, or extra laptop into a second screen — free, private, no account required.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-1D46C8.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-0.6%20(Test)-black.svg)](#supported-platforms)
+[![Version](https://img.shields.io/badge/Version-0.6.1%20(Test)-black.svg)](#supported-platforms)
 [![macOS](https://img.shields.io/badge/macOS-14%2B%20Apple%20Silicon-black.svg)](#installation--usage)
-[![Android](https://img.shields.io/badge/Android-8%2B%20(~108%20KB)-black.svg)](#installation--usage)
+[![Android](https://img.shields.io/badge/Android-8%2B%20(~109%20KB)-black.svg)](#installation--usage)
 [![iOS / iPadOS](https://img.shields.io/badge/iPadOS%20%2F%20iOS-16%2B-black.svg)](#installation--usage)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20(Test)-black.svg)](#supported-platforms)
+[![Linux](https://img.shields.io/badge/Linux-Rust%20(~882%20KB)-black.svg)](#supported-platforms)
+
+<br />
+
+<img src="docs/hero.png" alt="Magic Screen — Turn your tablet into a second screen" width="800" />
+
+</div>
 
 Magic Screen is an independent, open-source second-display app built for freelancers, video editors, digital marketers, and anyone working on a single laptop screen. No subscriptions. No sign-in. No ads. No cloud server.
 
 ---
 
 ## Features
+
+<div align="center">
+  <img src="docs/features.png" alt="Magic Screen features" width="760" />
+</div>
 
 - **Low-Latency Hardware Video:** Hardware-accelerated HEVC & H.264 streaming for crisp text and smooth motion.
 - **Wi-Fi & Zero-Setup USB:** Works over your local Wi-Fi, or plug in a USB cable for the lowest latency. On Mac, Magic Screen automatically switches to the cable when plugged in and falls back to Wi-Fi when unplugged.
@@ -26,7 +41,11 @@ Magic Screen is an independent, open-source second-display app built for freelan
 
 ## Supported Platforms
 
-Magic Screen is a **test version (0.6)**. Here is the honest status of every platform:
+<div align="center">
+  <img src="docs/any-device.png" alt="Works across Mac, Windows, iPad, Android, Huawei and Linux" width="760" />
+</div>
+
+Magic Screen is a **test version (0.6.1)**. Here is the honest status of every platform:
 
 | Platform | Role | Requirements | Real-Device Status |
 |---|---|---|---|
@@ -123,6 +142,10 @@ Windows does not include a built-in virtual monitor API for apps. Install the fr
 ---
 
 ## Support the Project
+
+<div align="center">
+  <img src="docs/goal.png" alt="$250 release goal breakdown" width="760" />
+</div>
 
 Hi — I'm **NhaJuly**, a full-time video editor and colorist in Phnom Penh, Cambodia, building Magic Screen after work for freelancers, digital marketers, video editors, and everyday laptop users.
 
